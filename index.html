@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lena Valentine | Video Editor</title>
+  <meta name="description" content="Portfolio Lena Valentine, basic video editor dengan CapCut.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#beranda" class="logo">Lena Valentine</a>
+    <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#tentang">Tentang</a>
+      <a href="#karya">Karya</a>
+      <a href="#kontak">Kontak</a>
+      <button id="themeBtn" class="theme-btn">Mode gelap</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div>
+        <p class="role">Basic Video Editor · CapCut</p>
+        <h1>Hai, aku Lena.</h1>
+        <p>Aku senang mengubah potongan video menjadi cerita singkat yang enak ditonton.</p>
+        <a href="#karya" class="btn">Lihat karyaku</a>
+      </div>
+      <img src="assets/foto-lena.jpg" alt="Foto Lena Valentine" class="photo">
+    </section>
+
+    <section id="tentang">
+      <h2>Tentang aku</h2>
+      <p>Aku editor video tingkat dasar yang biasa mengedit dengan CapCut, dan masih terus belajar lewat setiap video yang kubuat.</p>
+      <div class="tabs">
+        <button class="tab active" data-target="skill">Kemampuan</button>
+        <button class="tab" data-target="alur">Alur kerja</button>
+      </div>
+      <ul id="skill" class="panel">
+        <li>Memotong dan menyusun klip</li>
+        <li>Menambah musik</li>
+        <li>Menambah teks</li>
+        <li>Transisi sederhana</li>
+      </ul>
+      <ol id="alur" class="panel" hidden>
+        <li>Kumpulkan klip</li>
+        <li>Susun cerita</li>
+        <li>Edit di CapCut</li>
+        <li>Cek ulang lalu unggah</li>
+      </ol>
+    </section>
+
+    <section id="karya">
+      <h2>Karyaku</h2>
+      <article class="card">
+        <div class="thumb" aria-hidden="true">▶</div>
+        <div>
+          <h3>Video editan CapCut</h3>
+          <p>Salah satu hasil editanku, bisa ditonton di TikTok.</p>
+          <a class="btn" href="https://vt.tiktok.com/ZSG26xfYv/" target="_blank" rel="noopener">Tonton di TikTok</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="kontak">
+      <h2>Punya ide video?</h2>
+      <p>Tulis idemu, salin, lalu kirim ke TikTok <a href="https://www.tiktok.com/@valentine" target="_blank" rel="noopener">@valentine</a>.</p>
+      <form id="form" novalidate>
+        <label for="nama">Nama</label>
+        <input id="nama" type="text" autocomplete="name">
+        <label for="ide">Ide video</label>
+        <textarea id="ide" rows="4"></textarea>
+        <button class="btn" type="submit">Salin pesan</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© <span id="tahun"></span> Lena Valentine</footer>
+  <script src="script.js"></script>
+</body>
+</html>
